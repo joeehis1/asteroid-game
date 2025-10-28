@@ -36,10 +36,10 @@ def main():
         
 
         updatable.update(dt)
-        for asteroid in asteroids:
-            if asteroid.collides_with(player):
-                print("Game over")
-                sys.exit()
+        # for asteroid in asteroids:
+        #     if asteroid.collides_with(player):
+        #         print("Game over")
+        #         sys.exit()
 
         for player in drawable:
             player.draw(screen)
